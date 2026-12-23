@@ -25,6 +25,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.USERNAME1 }}/my-demo-repo:latest
+          tags: ${{ secrets.USERNAME1 }}/docker-website.demo:latest
 
 demo:latest
